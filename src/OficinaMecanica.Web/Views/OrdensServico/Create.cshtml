@@ -1,0 +1,27 @@
+@model OrdemServicoViewModel
+@{
+    ViewData["Title"] = "Nova ordem de serviço";
+}
+
+<h2>Nova ordem de serviço</h2>
+<hr />
+@if (Model.Clientes is null || !Model.Clientes.Any())
+{
+    <div class="alert alert-warning">
+        Cadastre um cliente antes de abrir uma ordem de serviço.
+        <a asp-controller="Clientes" asp-action="Create" class="alert-link">Cadastrar cliente</a>
+    </div>
+}
+<div class="row">
+    <div class="col-md-8">
+        <form asp-controller="OrdensServico" asp-action="Create" method="post">
+            <partial name="_Form" model="Model" />
+            <button type="submit" class="btn btn-primary"><i class="bi bi-save"></i> Salvar</button>
+            <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

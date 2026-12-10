@@ -1,0 +1,11 @@
+html {
+  font-size: 15px;
+}
+
+.table td, .table th {
+  vertical-align: middle;
+}
+
+.navbar-brand i {
+  margin-right: .25rem;
+}

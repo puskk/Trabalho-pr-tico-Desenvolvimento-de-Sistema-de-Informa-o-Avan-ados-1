@@ -1,0 +1,14 @@
+@model ClienteViewModel
+
+<dl class="row">
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Nome)</dt>
+    <dd class="col-sm-9">@Model.Nome</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Telefone)</dt>
+    <dd class="col-sm-9">@Model.Telefone</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Email)</dt>
+    <dd class="col-sm-9">@Model.Email</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.DataCadastro)</dt>
+    <dd class="col-sm-9">@Model.DataCadastro.ToString("dd/MM/yyyy")</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.QuantidadeOrdens)</dt>
+    <dd class="col-sm-9">@Model.QuantidadeOrdens</dd>
+</dl>

@@ -1,0 +1,14 @@
+@model OrdemServicoViewModel
+@{
+    ViewData["Title"] = "Excluir ordem de serviço";
+}
+
+<h2>Excluir ordem de serviço</h2>
+<div class="alert alert-warning">Tem certeza de que deseja excluir esta ordem de serviço?</div>
+<hr />
+<partial name="_Dados" model="Model" />
+
+<form asp-controller="OrdensServico" asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button type="submit" class="btn btn-danger"><i class="bi bi-trash"></i> Excluir</button>
+    <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+</form>

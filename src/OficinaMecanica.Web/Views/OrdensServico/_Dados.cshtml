@@ -1,0 +1,14 @@
+@model OrdemServicoViewModel
+
+<dl class="row">
+    <dt class="col-sm-3">Número</dt>
+    <dd class="col-sm-9">#@Model.Id</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.ClienteNome)</dt>
+    <dd class="col-sm-9">@Model.ClienteNome</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Descricao)</dt>
+    <dd class="col-sm-9">@Model.Descricao</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.DataEntrada)</dt>
+    <dd class="col-sm-9">@Model.DataEntrada.ToString("dd/MM/yyyy")</dd>
+    <dt class="col-sm-3">@Html.DisplayNameFor(m => m.Valor)</dt>
+    <dd class="col-sm-9">@Model.Valor.ToString("C")</dd>
+</dl>

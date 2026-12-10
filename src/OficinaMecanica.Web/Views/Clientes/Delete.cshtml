@@ -1,0 +1,20 @@
+@model ClienteViewModel
+@{
+    ViewData["Title"] = "Excluir cliente";
+}
+
+<h2>Excluir cliente</h2>
+<div class="alert alert-warning">Tem certeza de que deseja excluir este cliente?</div>
+@if (Model.QuantidadeOrdens > 0)
+{
+    <div class="alert alert-danger">
+        Este cliente possui @Model.QuantidadeOrdens ordem(ns) de serviço vinculada(s) e não poderá ser excluído.
+    </div>
+}
+<hr />
+<partial name="_Dados" model="Model" />
+
+<form asp-controller="Clientes" asp-action="Delete" asp-route-id="@Model.Id" method="post">
+    <button type="submit" class="btn btn-danger"><i class="bi bi-trash"></i> Excluir</button>
+    <a asp-action="Index" class="btn btn-secondary">Voltar</a>
+</form>
